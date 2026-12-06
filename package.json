@@ -162,7 +162,7 @@
     "@tiptap/extension-code-block": "3.31.3",
     "@tiptap/extension-code-block-lowlight": "3.31.3",
     "@tiptap/extension-collaboration": "3.31.3",
-    "@tiptap/extension-details": "3.31.3",
+    "@tiptap/extension-details": "3.35.1",
     "@tiptap/extension-drag-handle": "3.31.3",
     "@tiptap/extension-drag-handle-react": "3.31.3",
     "@tiptap/extension-emoji": "3.31.3",
